@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 打包产物
+build/
+dist/
+
+# 运行期临时文件
+peektable-utf8-*.csv
+peektable_*[0-9a-f]*
+*.pyz
+
+# 开发脚本
+_*.py
+_scratch/
+
+# 测试遗留
+tmp*.csv
+frame_*.png
+
+# 测试数据（测试自己造临时文件，不需要入库）
+_fixtures/

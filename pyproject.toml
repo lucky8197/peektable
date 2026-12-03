@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peektable"
+version = "1.0.0"
+description = "Peek into huge CSV, Excel, JSON and Parquet files instantly. Auto encoding detection for GBK."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "luoliang" }]
+keywords = ["csv", "excel", "xlsx", "parquet", "viewer", "duckdb", "gbk", "encoding"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Simplified)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "duckdb>=1.0",
+    "chardet>=5.0",
+    "openpyxl>=3.1",
+    "xlrd>=2.0",
+    "tkinterdnd2>=0.4",
+]
+
+[project.scripts]
+peektable = "peektable.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
